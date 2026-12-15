@@ -4,6 +4,7 @@
 
 @section('content')
     <h1>สร้างการ์ดอวยพร</h1>
+    //ค่าส่งไปที่ การ์ด=ปลายทาง get=ส่งข้อมูล
     <form action="{{ route('card.index') }}" method="get">
         <label for="">ส่งถึง</label>
         <input type="text" name="to" required>

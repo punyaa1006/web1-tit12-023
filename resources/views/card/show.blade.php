@@ -4,7 +4,7 @@
 
 @section ('content')
     <div.class="card">
-        <h1>การ์ดอวยพร</h1>
+        <h1 style="color:red">การ์ดอวยพร</h1>
 
         <p>{{ $wish}}</p>
 
